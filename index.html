@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Espelho Quântico</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <h1>Espelho Quântico</h1>
+  <!-- Cena 3D removida pelo usuário -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <div class="controls">
+    <button id="toggleSpin">Pausar</button>
+  </div>
+  <!-- Espelho 3D interativo -->
+  <div class="mirror" id="mirror" aria-label="Espelho 3D interativo">
+    <div class="mirror__frame">
+      <div class="mirror__glass"></div>
+    </div>
+  </div>
+
+  <div id="threeContainer" style="width:800px;height:600px;margin:20px auto;"></div>
+  <script src="bg.js"></script>
+  <!-- Three.js via CDN -->
+  <script src="https://unpkg.com/three@0.152.2/build/three.min.js"></script>
+  <script src="three-game.js"></script>
+  <script src="cube-control.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>
+
